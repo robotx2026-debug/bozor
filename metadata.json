@@ -1,0 +1,6 @@
+{
+  "name": "Shopping Market",
+  "description": "Dunyo darajasidagi qulay va hamyonbop mahsulotlar internet do'koni. Bo'lib to'lash, 1 kunda yetkazib berish, avto zapchastlar, atirlar, smartfonlar va uy-ro'zg'or buyumlari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
